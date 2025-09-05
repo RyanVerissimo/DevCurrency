@@ -1,0 +1,35 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.title {
+  color: #fff;
+}
+
+.span {
+  color: #fff;
+}
+
+a {
+  color: #30beff;
+}
+
+@media (max-width: 550px) {
+  .title {
+    font-size: 25px;
+  }
+}
+@media (max-width: 472px) {
+  .title {
+    font-size: 20px;
+  }
+}
+@media (max-width: 342px) {
+  .title {
+    font-size: 15px;
+  }
+}
